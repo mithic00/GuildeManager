@@ -410,7 +410,7 @@ Rareté : 1
 Avantage : Polyvalence inégalable.
 Défaut : Extrêmement difficile et chronophage à apprendre
 Anecdote : On dit que le premier être magique à maitrisé cette magie à mis des siècles a y arriver.
-Spécialité : Contient littéralement tous les sorts de tous les élémentaires. Chaque apprentissage se faire différemment et est donc plus long à assimiler.
+Spécialité : Contient littéralement tous les sorts de tous les élémentaires. Chaque apprentissage se fait différemment et est donc plus long à assimiler.
 
 - Elémentaire Temporel (Magie perdu)
 Description : Cette magie à disparu dans les 4 univers. Elle consiste à manipuler le temps autour de soit.
