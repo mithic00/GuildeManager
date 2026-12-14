@@ -26,7 +26,7 @@ Anecdote : Parmi les puristes, mage et sorcier ne peuvent pas s'entendre.
 Spécialité : Création et entretien de portail de téléportation
 
 - Clerc
-Description : Le clair possède une magie tourné vers la lumière et la vie. A la différence des élémentaires respectifs, il ne peut pas manipuler la lumière et la vie déjà existante. Ou du moins, pas aussi efficacement. C’est une magie traditionneLLement tournée vers Le soin et La réparation.
+Description : Le clerc possède une magie tourné vers la lumière et la vie. A la différence des élémentaires respectifs, il ne peut pas manipuler la lumière et la vie déjà existante. Ou du moins, pas aussi efficacement. C’est une magie traditionneLLement tournée vers Le soin et La réparation.
 Rareté : 80
 Avantage : Panel de soin très large
 Défaut : Fable capacité offensive.
